@@ -51,7 +51,7 @@ php -m | grep -i phalcon
 ```
 
 > To run on **v6** instead, skip this step and require the package:
-> `composer require phalcon/phalcon:^6.0@alpha`.
+> `composer require phalcon/phalcon:^6.0`.
 
 ### 2. Install dependencies
 

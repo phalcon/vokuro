@@ -2,6 +2,17 @@
 
 All notable changes to `phalcon/vokuro` are documented here. The format is based on [Keep a Changelog][keep_a_changelog] and this project adheres to [Semantic Versioning][semantic_versioning].
 
+## [5.0.5](https://github.com/phalcon/vokuro/releases/tag/v5.0.5) (2026-11-29)
+
+### Added
+
+- The CI runs the tests on PHP 8.6
+
+### Changed
+
+- The development requirements for `phalcon/phalcon`, `phalcon/phql` and `phalcon/volt` are now `^6.0` and `^1.0` (the stable releases)
+- The installation guide uses `phalcon/phalcon:^6.0` for the v6 variant
+
 ## [5.0.4](https://github.com/phalcon/vokuro/releases/tag/v5.0.4) (2026-07-14)
 
 ### Added

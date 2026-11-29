@@ -74,6 +74,7 @@ jobs:
           - '8.3'
           - '8.4'
           - '8.5'
+          - '8.6'
         variant:
           # v5 = cphalcon C extension; v6 = phalcon/phalcon composer package
           - 'v5'
