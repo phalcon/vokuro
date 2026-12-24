@@ -69,7 +69,7 @@ USER ${USER}
 # Install dependencies. Phalcon is provided by:
 #  - v5: the C extension installed above (the phalcon/phalcon dev package stays dormant)
 #  - v6: the phalcon/phalcon package (a dev dependency) since no extension is installed
-RUN composer install --prefer-dist --no-interaction --no-progress
+RUN composer install --prefer-dist --no-interaction --no-progress --no-security-blocking
 
 EXPOSE 8080
 

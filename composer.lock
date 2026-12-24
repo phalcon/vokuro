@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "cakephp/chronos",
-            "version": "3.5.2",
+            "version": "3.5.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/cakephp/chronos.git",
-                "reference": "14cdc15ced007a71fff2482d2b993223cb0c33a7"
+                "reference": "dc0798ddae2701ab75102960968b7ef8cdd9e347"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/cakephp/chronos/zipball/14cdc15ced007a71fff2482d2b993223cb0c33a7",
-                "reference": "14cdc15ced007a71fff2482d2b993223cb0c33a7",
+                "url": "https://api.github.com/repos/cakephp/chronos/zipball/dc0798ddae2701ab75102960968b7ef8cdd9e347",
+                "reference": "dc0798ddae2701ab75102960968b7ef8cdd9e347",
                 "shasum": ""
             },
             "require": {
@@ -63,8 +63,8 @@
                 "issues": "https://github.com/cakephp/chronos/issues",
                 "source": "https://github.com/cakephp/chronos"
             },
-            "time": "2026-11-27T22:13:13+00:00",
-            "published-time": "2026-11-27T22:13:57+00:00"
+            "time": "2026-12-20T10:32:59+00:00",
+            "published-time": "2026-12-20T10:56:23+00:00"
         },
         {
             "name": "cakephp/core",
@@ -834,16 +834,16 @@
         },
         {
             "name": "phalcon/traits",
-            "version": "4.2.0",
+            "version": "v4.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phalcon/traits.git",
-                "reference": "ac5b6fd46c39c0c7bc1ff2ad2f5dae3e17094ea2"
+                "reference": "8ca66947c281332b6169c311833c9c310861c948"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phalcon/traits/zipball/ac5b6fd46c39c0c7bc1ff2ad2f5dae3e17094ea2",
-                "reference": "ac5b6fd46c39c0c7bc1ff2ad2f5dae3e17094ea2",
+                "url": "https://api.github.com/repos/phalcon/traits/zipball/8ca66947c281332b6169c311833c9c310861c948",
+                "reference": "8ca66947c281332b6169c311833c9c310861c948",
                 "shasum": ""
             },
             "require": {
@@ -856,7 +856,7 @@
                 "pds/composer-script-names": "^1.0",
                 "pds/skeleton": "^1.0",
                 "phalcon/code-quality": "^1.0",
-                "phalcon/talon": "^1.0.0",
+                "phalcon/talon": "^2.0.0",
                 "phpstan/phpstan": "^2.2",
                 "phpunit/phpunit": "^10.5",
                 "squizlabs/php_codesniffer": "^4.0"
@@ -912,8 +912,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-10-30T14:07:19+00:00",
-            "published-time": "2026-10-30T14:10:14+00:00"
+            "time": "2026-12-23T14:58:25+00:00",
+            "published-time": "2026-12-23T14:58:57+00:00"
         },
         {
             "name": "phpoption/phpoption",
@@ -1338,16 +1338,16 @@
         },
         {
             "name": "symfony/config",
-            "version": "v6.4.51",
+            "version": "v6.4.53",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/config.git",
-                "reference": "c52ebade4a9b6f18300ec543310044f966ded7d2"
+                "reference": "c98594497c035c3576fa03cb713fc2577f10ba9f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/config/zipball/c52ebade4a9b6f18300ec543310044f966ded7d2",
-                "reference": "c52ebade4a9b6f18300ec543310044f966ded7d2",
+                "url": "https://api.github.com/repos/symfony/config/zipball/c98594497c035c3576fa03cb713fc2577f10ba9f",
+                "reference": "c98594497c035c3576fa03cb713fc2577f10ba9f",
                 "shasum": ""
             },
             "require": {
@@ -1393,7 +1393,7 @@
             "description": "Helps you find, load, combine, autofill and validate configuration values of any kind",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/config/tree/v6.4.51"
+                "source": "https://github.com/symfony/config/tree/v6.4.53"
             },
             "funding": [
                 {
@@ -1413,8 +1413,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-09T11:41:22+00:00",
-            "published-time": "2026-11-25T09:21:06+00:00"
+            "time": "2026-12-04T09:36:16+00:00",
+            "published-time": "2026-12-16T08:18:50+00:00"
         },
         {
             "name": "symfony/console",
@@ -1826,16 +1826,16 @@
         },
         {
             "name": "symfony/mailer",
-            "version": "v6.4.51",
+            "version": "v6.4.53",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/mailer.git",
-                "reference": "79bb3d693255fb18d8bdbcdc36d1dce18da5cde1"
+                "reference": "bfe2599d2c67029c48413203cd4a2dc41fd28683"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/mailer/zipball/79bb3d693255fb18d8bdbcdc36d1dce18da5cde1",
-                "reference": "79bb3d693255fb18d8bdbcdc36d1dce18da5cde1",
+                "url": "https://api.github.com/repos/symfony/mailer/zipball/bfe2599d2c67029c48413203cd4a2dc41fd28683",
+                "reference": "bfe2599d2c67029c48413203cd4a2dc41fd28683",
                 "shasum": ""
             },
             "require": {
@@ -1886,7 +1886,7 @@
             "description": "Helps sending emails",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/mailer/tree/v6.4.51"
+                "source": "https://github.com/symfony/mailer/tree/v6.4.53"
             },
             "funding": [
                 {
@@ -1906,21 +1906,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-07T21:20:37+00:00",
-            "published-time": "2026-11-25T09:20:28+00:00"
+            "time": "2026-12-13T16:26:38+00:00",
+            "published-time": "2026-12-16T08:18:19+00:00"
         },
         {
             "name": "symfony/mime",
-            "version": "v6.4.51",
+            "version": "v6.4.53",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/mime.git",
-                "reference": "77b3235122131da0acec515e3cf28816b142739b"
+                "reference": "4ffd6cb3abd88b1043a971a1d237e0a44c163f9d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/mime/zipball/77b3235122131da0acec515e3cf28816b142739b",
-                "reference": "77b3235122131da0acec515e3cf28816b142739b",
+                "url": "https://api.github.com/repos/symfony/mime/zipball/4ffd6cb3abd88b1043a971a1d237e0a44c163f9d",
+                "reference": "4ffd6cb3abd88b1043a971a1d237e0a44c163f9d",
                 "shasum": ""
             },
             "require": {
@@ -1976,7 +1976,7 @@
                 "mime-type"
             ],
             "support": {
-                "source": "https://github.com/symfony/mime/tree/v6.4.51"
+                "source": "https://github.com/symfony/mime/tree/v6.4.53"
             },
             "funding": [
                 {
@@ -1996,8 +1996,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-23T08:14:24+00:00",
-            "published-time": "2026-11-25T09:19:32+00:00"
+            "time": "2026-12-16T06:59:51+00:00",
+            "published-time": "2026-12-16T08:17:58+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -2601,16 +2601,16 @@
         },
         {
             "name": "symfony/string",
-            "version": "v6.4.49",
+            "version": "v6.4.53",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/string.git",
-                "reference": "6910c3715e0bd5cb2d3416348c0051bf54d43201"
+                "reference": "d3dccd5929d4c7a42710bcaaf071825801920dee"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/string/zipball/6910c3715e0bd5cb2d3416348c0051bf54d43201",
-                "reference": "6910c3715e0bd5cb2d3416348c0051bf54d43201",
+                "url": "https://api.github.com/repos/symfony/string/zipball/d3dccd5929d4c7a42710bcaaf071825801920dee",
+                "reference": "d3dccd5929d4c7a42710bcaaf071825801920dee",
                 "shasum": ""
             },
             "require": {
@@ -2666,7 +2666,7 @@
                 "utf8"
             ],
             "support": {
-                "source": "https://github.com/symfony/string/tree/v6.4.49"
+                "source": "https://github.com/symfony/string/tree/v6.4.53"
             },
             "funding": [
                 {
@@ -2686,8 +2686,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-23T15:23:41+00:00",
-            "published-time": "2026-10-28T18:17:03+00:00"
+            "time": "2026-12-09T10:55:58+00:00",
+            "published-time": "2026-12-16T08:18:14+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
@@ -4285,11 +4285,11 @@
         },
         {
             "name": "phpstan/phpstan",
-            "version": "2.4.0",
+            "version": "2.4.1",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/ea68c21b4f16a6969196a8c663dcf58e7bae5504",
-                "reference": "ea68c21b4f16a6969196a8c663dcf58e7bae5504",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/bbf7021779e4d878e07921175373886dc8464944",
+                "reference": "bbf7021779e4d878e07921175373886dc8464944",
                 "shasum": ""
             },
             "require": {
@@ -4345,8 +4345,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-04T09:27:29+00:00",
-            "published-time": "2026-12-04T09:28:08+00:00"
+            "time": "2026-12-21T22:18:31+00:00",
+            "published-time": "2026-12-21T22:18:53+00:00"
         },
         {
             "name": "phpunit/php-code-coverage",
@@ -6356,25 +6356,28 @@
         },
         {
             "name": "symfony/browser-kit",
-            "version": "v6.4.51",
+            "version": "v6.4.53",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/browser-kit.git",
-                "reference": "ddcf50ef08cbe3c23f070f433d6029ef25c6deb1"
+                "reference": "71dd0bb5a96f59eb5dc2c6726cf3a84f0f7d7096"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/browser-kit/zipball/ddcf50ef08cbe3c23f070f433d6029ef25c6deb1",
-                "reference": "ddcf50ef08cbe3c23f070f433d6029ef25c6deb1",
+                "url": "https://api.github.com/repos/symfony/browser-kit/zipball/71dd0bb5a96f59eb5dc2c6726cf3a84f0f7d7096",
+                "reference": "71dd0bb5a96f59eb5dc2c6726cf3a84f0f7d7096",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.1",
                 "symfony/dom-crawler": "^5.4|^6.0|^7.0"
             },
+            "conflict": {
+                "symfony/http-client": "<5.4.57|>=6.0,<6.4.51|>=7.0,<7.4.24|>=8.0,<8.1.12"
+            },
             "require-dev": {
                 "symfony/css-selector": "^5.4|^6.0|^7.0",
-                "symfony/http-client": "^5.4|^6.0|^7.0",
+                "symfony/http-client": "^5.4.57|^6.4.51|^7.4.24",
                 "symfony/http-foundation": "^5.4|^6.0|^7.0",
                 "symfony/mime": "^5.4|^6.0|^7.0",
                 "symfony/process": "^5.4|^6.0|^7.0"
@@ -6405,7 +6408,7 @@
             "description": "Simulates the behavior of a web browser, allowing you to make requests, click on links and submit forms programmatically",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/browser-kit/tree/v6.4.51"
+                "source": "https://github.com/symfony/browser-kit/tree/v6.4.53"
             },
             "funding": [
                 {
@@ -6425,21 +6428,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-12T10:11:17+00:00",
-            "published-time": "2026-11-25T09:20:44+00:00"
+            "time": "2026-12-15T18:37:09+00:00",
+            "published-time": "2026-12-16T08:19:13+00:00"
         },
         {
             "name": "symfony/dom-crawler",
-            "version": "v6.4.49",
+            "version": "v6.4.53",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/dom-crawler.git",
-                "reference": "b15b7e261c886579807d047c821b1cbc4ff81649"
+                "reference": "20bfc60a564e1c9d51bad08b5d8a7781e66c31f3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/dom-crawler/zipball/b15b7e261c886579807d047c821b1cbc4ff81649",
-                "reference": "b15b7e261c886579807d047c821b1cbc4ff81649",
+                "url": "https://api.github.com/repos/symfony/dom-crawler/zipball/20bfc60a564e1c9d51bad08b5d8a7781e66c31f3",
+                "reference": "20bfc60a564e1c9d51bad08b5d8a7781e66c31f3",
                 "shasum": ""
             },
             "require": {
@@ -6477,7 +6480,7 @@
             "description": "Eases DOM navigation for HTML and XML documents",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/dom-crawler/tree/v6.4.49"
+                "source": "https://github.com/symfony/dom-crawler/tree/v6.4.53"
             },
             "funding": [
                 {
@@ -6497,8 +6500,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T12:35:52+00:00",
-            "published-time": "2026-10-28T18:16:17+00:00"
+            "time": "2026-12-15T18:37:09+00:00",
+            "published-time": "2026-12-16T08:18:47+00:00"
         },
         {
             "name": "symfony/finder",
@@ -6571,16 +6574,16 @@
         },
         {
             "name": "symfony/http-client",
-            "version": "v6.4.51",
+            "version": "v6.4.53",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/http-client.git",
-                "reference": "cf0af7e7152a11c4ce725a3717dc62f9df3dbb9f"
+                "reference": "27268e7e681df116a2b6a314855838a9c5491de0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/http-client/zipball/cf0af7e7152a11c4ce725a3717dc62f9df3dbb9f",
-                "reference": "cf0af7e7152a11c4ce725a3717dc62f9df3dbb9f",
+                "url": "https://api.github.com/repos/symfony/http-client/zipball/27268e7e681df116a2b6a314855838a9c5491de0",
+                "reference": "27268e7e681df116a2b6a314855838a9c5491de0",
                 "shasum": ""
             },
             "require": {
@@ -6607,6 +6610,7 @@
                 "amphp/http-tunnel": "^1.0",
                 "amphp/socket": "^1.1",
                 "guzzlehttp/promises": "^1.4|^2.0",
+                "kelunik/certificate": "^1.1.3",
                 "nyholm/psr7": "^1.0",
                 "php-http/httplug": "^1.0|^2.0",
                 "psr/http-client": "^1.0",
@@ -6646,7 +6650,7 @@
                 "http"
             ],
             "support": {
-                "source": "https://github.com/symfony/http-client/tree/v6.4.51"
+                "source": "https://github.com/symfony/http-client/tree/v6.4.53"
             },
             "funding": [
                 {
@@ -6666,8 +6670,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-25T07:24:05+00:00",
-            "published-time": "2026-11-25T09:20:06+00:00"
+            "time": "2026-12-16T06:59:51+00:00",
+            "published-time": "2026-12-16T08:17:47+00:00"
         },
         {
             "name": "symfony/http-client-contracts",
